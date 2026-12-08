@@ -1,0 +1,23 @@
+name: Request a Jira app watchlist
+description: Get a first snapshot of your Jira Marketplace competitors.
+title: "Watchlist request for "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Include only links and context you are comfortable sharing here. We can respond in the issue. The first custom snapshot is free for pilot participants.
+  - type: textarea
+    id: apps
+    attributes:
+      label: Marketplace apps to watch
+      description: Paste one to five public Atlassian Marketplace listing URLs, one per line.
+      placeholder: https://marketplace.atlassian.com/apps/...
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What do you review each week?
+      description: Share the category or decision you want the report to help with.
+    validations:
+      required: false

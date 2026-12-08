@@ -6,6 +6,10 @@
 
 [Open the documentation and crawlable sample explorer](https://intius.github.io/evp-labs-data-extractors/actors/atlassian-marketplace/) for quick inputs, integration links, real sample rows, and ready-made task examples.
 
+## Jira app competitor watchlist
+
+Follow releases and changes in public install and review counts for Jira Cloud test management apps. The report includes a CSV history you can load in Google Sheets. [See the watchlist](https://intius.github.io/evp-labs-data-extractors/jira-test-management/) · [Request a first snapshot for your category](https://github.com/intius/evp-atlassian-marketplace-scraper/issues/new?template=watchlist.yml)
+
 ## Why use this Atlassian Marketplace scraper?
 
 - Export Atlassian Marketplace data without building or maintaining a custom scraper
